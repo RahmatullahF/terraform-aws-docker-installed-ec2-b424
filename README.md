@@ -14,6 +14,6 @@ provider "aws" {
 
 module "docker_instance" {
     source = "RahmatullahF/terraform-aws-docker-installed-ec2-b424/aws"
-    key_name = "radwin"
+    key_name = "enter_your_key_name_without .pem"
 }
 
